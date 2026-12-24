@@ -3,7 +3,7 @@
  * sin conexión abre la copia guardada. Las llamadas a Google (Apps Script) no pasan por acá.
  * Al cambiar cualquier archivo de la app, subí también este con VERSION + 1.
  */
-var VERSION = 2;
+var VERSION = 5;
 var CACHE = 'poly-ventas-v' + VERSION;
 var ARCHIVOS = ['./', './index.html', './manifest.webmanifest', './jsQR.js',
                 './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
